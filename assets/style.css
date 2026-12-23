@@ -9,8 +9,8 @@ p{margin:0;max-width:62ch;text-wrap:pretty}a{color:var(--blue);text-underline-of
 a:hover{text-decoration-thickness:3px}img,svg{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}.blue :focus-visible,footer :focus-visible{outline-color:var(--yellow)}
 .skip{position:absolute;left:-999px;background:var(--ink);color:#fff;padding:12px 18px;z-index:9}.skip:focus{left:0}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;padding:20px var(--gut);background:var(--cloth)}
-header .logo{flex:none}header .logo img{width:auto;height:44px}
+body>header{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;padding:20px var(--gut);background:var(--cloth)}
+body>header .logo{flex:none}header .logo img{width:auto;height:44px}
 nav{display:flex;gap:clamp(16px,3vw,36px)}nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px 0;border-bottom:3px solid transparent}nav a:hover{border-color:var(--ink)}nav a[aria-current]{border-color:var(--blue)}
 .band{padding:var(--gap) var(--gut)}.cloth{background:var(--cloth)}.blue{background:var(--blue);color:#fff}.blue a:not(.btn){color:#fff}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;background:var(--blue);color:#fff;font:600 17px/1.2 Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer}
@@ -44,10 +44,15 @@ form .btn{justify-self:start}form small{color:var(--slate);font-size:15px}#statu
 footer{background:var(--ink);color:#fff;padding:clamp(44px,5vw,80px) var(--gut) 32px}footer a{color:#fff}
 footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px 60px}footer .logo img{height:64px;width:auto}footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 28px}footer li a{display:block;padding:10px 0;text-decoration:none}footer li a:hover{text-decoration:underline}footer .small{color:#A9B0C8;font-size:15px;margin-top:40px}
 @media(max-width:820px){.hero .top,.split,.project,.two,.faq{grid-template-columns:minmax(0,1fr)}.project:nth-child(even) .media{order:0}#hoist{height:clamp(270px,76vw,480px)}}
-@media(max-width:600px){header{padding-block:14px}header .logo img{height:36px}nav{gap:14px}nav a{font-size:15px}.derive{grid-template-columns:minmax(0,1fr)}.derive .pic{height:220px}.doc-head{grid-template-columns:minmax(0,1fr)}.doc-head svg{order:-1}}
+@media(max-width:600px){body>header{padding-block:14px}header .logo img{height:36px}nav{gap:14px}nav a{font-size:15px}.derive{grid-template-columns:minmax(0,1fr)}.derive .pic{height:220px}.doc-head{grid-template-columns:minmax(0,1fr)}.doc-head svg{order:-1}}
 @media(max-width:380px){header .logo img{height:32px}nav{gap:11px}nav a{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .media.flag.dark{background:var(--ink)}
 .derive .pic svg,.derive .pic img{height:clamp(100px,12vw,172px)}
 @media(min-width:821px){.project:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.project:nth-child(even) .media{aspect-ratio:auto;min-height:320px}.project:nth-child(even) .media.flag svg{width:auto;height:200px}}
 .title,.hero{margin-top:-1px}.title p.actions:last-child{margin:28px 0 0}
+h1.long{font-size:clamp(32px,4.8vw,66px);max-width:20ch;margin-top:12px}.title .actions{margin-top:0}.title .dates{margin-top:18px;font-size:15px}
+.entry{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px 6vw;padding:clamp(28px,3.4vw,48px) 0;border-top:2px solid var(--ink)}.entry:last-child{border-bottom:2px solid var(--ink)}.entry h3 a{color:var(--ink);text-decoration-thickness:2px}.entry h3 a:hover{color:var(--blue)}.entry .dates{margin-top:12px}
+.prose{font-size:18px}.prose ul{padding-left:1.2em;max-width:62ch}.prose li+li{margin-top:8px}.prose figure{margin:40px 0}.prose figure img{margin:0}.prose figcaption{color:var(--slate);font-size:15px;margin-top:12px;max-width:62ch}.prose blockquote{margin-inline:0;padding:20px 24px;background:var(--cloth)}
+.scroll{overflow-x:auto}.prose .scroll table{display:table;border-collapse:collapse;width:100%;max-width:620px}.prose .scroll td,.prose .scroll th{border:0;border-bottom:1px solid var(--ink);padding:12px 20px 12px 0;font-variant-numeric:tabular-nums}
+@media(max-width:820px){.entry{grid-template-columns:minmax(0,1fr)}}
