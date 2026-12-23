@@ -1,126 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-        <link rel="icon" type="image/png" href="favicon.png">
-        <title>About | AlestA Dynamics</title>
-    </head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Alesta Dynamics</title>
+<meta name="description" content="Who is behind Alesta Dynamics, what the work covers, and where the name and mark come from.">
+<meta property="og:title" content="About | Alesta Dynamics">
+<meta property="og:description" content="Who is behind Alesta Dynamics, what the work covers, and where the name and mark come from.">
+<meta property="og:image" content="https://alestadynamics.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#DADBD7">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Alesta Dynamics, home" width="144" height="48"></a>
+  <nav aria-label="Main"><a href="index.html">Projects</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="main">
 
-    <body class="bg-slate-900 flex flex-col min-h-screen">
-        <header class="flex justify-between items-center p-6 bg-slate-950 border-b border-emerald-500/20">
-        <div class="flex flex-col items-end">
-            <a class="text-emerald-500 font-bold text-xl font-mono tracking-tighter" href="index.html">
-                alesta<span class="text-red-600">.</span>dynamics
-            </a>
-            <span class="text-white text-xs">By ege</span>
-        </div>
-        <nav class="text-emerald-500 tracking-widest font-mono text-xs flex gap-6">
-             <a href="index.html" class="hover:text-white uppercase transition-all">Home</a>
-             <a href="about.html" class="text-white uppercase">About</a>
-             <a href="contact.html" class="hover:text-white uppercase transition-all">Contact</a>
-        </nav>
-        </header>
+<section class="title"><h1>Raw mechanics, meet autonomous intelligence</h1><p>Alesta Dynamics exists to close the gap between the two. It is an open-source research and development platform, and everything made on it is open down to the last detail.</p></section>
+<section class="band"><div class="two">
+  <div class="stack"><h2>Ege Üçyol</h2><p>I created Alesta Dynamics, and I am studying in the Department of Mechanical and Process Engineering at the University of Bremen.</p><p>I work on structural mechanics, 3D modelling, custom projects, NAS systems and custom circuit boards, with a focus on small form factor design and prototyping.</p></div>
+  <ul class="skills"><li>Autodesk Fusion 360</li><li>SFF case design</li><li>System architecture</li><li>Custom board design</li></ul>
+</div></section>
+<section class="band" id="mark" style="padding-top:0"><h2>Two flags make one letter</h2>
+<div class="derive">
+  <figure><div class="pic"><svg xmlns="http://www.w3.org/2000/svg" width="240" height="200" viewBox="0 0 120 100" role="img" aria-label="Blue flag with a white square"><rect x="0" y="0" width="120" height="100" fill="#0A3CE0"/><rect x="40" y="33" width="40" height="34" fill="#FFFFFF"/></svg></div><figcaption><b>Flag P, the Blue Peter</b>Flown in harbour, it calls everyone aboard because the ship is about to sail. That is what “alesta” means: ready.</figcaption></figure>
+  <figure><div class="pic"><svg xmlns="http://www.w3.org/2000/svg" width="240" height="200" viewBox="0 0 120 100" role="img" aria-label="White and blue swallow-tailed flag"><path d="M0 0H60V100H0Z" fill="#FFFFFF"/><path d="M60 0H120L92 50L120 100H60Z" fill="#0A3CE0"/></svg></div><figcaption><b>Flag A, the swallowtail</b>The first letter of the name, and one of only two letter flags with a notch cut into the edge.</figcaption></figure>
+  <figure><div class="pic"><img src="assets/mark.svg" alt="Alesta Dynamics mark" width="180" height="180"></div><figcaption><b>The mark</b>The white square from P and the notch from A, turned to point up. Together they read as a capital A.</figcaption></figure>
+</div></section>
+<section class="band blue"><div class="two"><h2>Find the work, or the person</h2><ul class="links">
+  <li><a href="https://github.com/ege-labs"><b>GitHub</b><span>ege-labs</span></a></li>
+  <li><a href="https://www.linkedin.com/in/eucyol/"><b>LinkedIn</b><span>eucyol</span></a></li>
+  <li><a href="contact.html"><b>Message</b><span>contact form</span></a></li>
+</ul></div></section>
+</main>
+<footer>
+  <div class="cols">
+    <a class="logo" href="index.html"><img src="assets/logo-white.svg" alt="Alesta Dynamics, home" width="210" height="70"></a>
+    <ul>
+      <li><a href="index.html#work">Projects</a></li><li><a href="about.html">About</a></li><li><a href="FAQ.html">Questions</a></li><li><a href="contact.html">Contact</a></li>
+      <li><a href="https://github.com/ege-labs">GitHub</a></li><li><a href="https://www.linkedin.com/in/eucyol/">LinkedIn</a></li>
+    </ul>
+  </div>
+  <p class="small">© 2026 Alesta Dynamics. Designed and built by Ege Üçyol in Bremen, Germany.</p>
+</footer>
 
-        <main class="flex-grow p-10">
-    <div class="max-w-4xl mx-auto mb-16">
-        <h2 class="text-emerald-500 font-mono text-3xl font-bold uppercase tracking-[0.3em]">
-            System_About<span class="text-red-600">.</span>exe
-        </h2>
-        <p class="text-slate-500 text-xs mt-2 font-mono uppercase tracking-widest opacity-60">
-            Internal system overview & design philosophy
-        </p>
-    </div>
-
-    <div class="max-w-4xl mx-auto space-y-20">
-        
-        <section class="flex flex-col md:flex-row gap-10 items-start">
-            <div class="md:w-1/3">
-                <span class="text-slate-600 font-mono text-[10px] uppercase tracking-[0.4em]">01// Vision</span>
-                <h3 class="text-emerald-400 font-mono font-bold text-xl uppercase mt-2">AlestA Dynamics</h3>
-            </div>
-            <div class="md:w-2/3 border-l border-emerald-500/10 pl-8">
-                <p class="text-slate-400 font-mono text-sm leading-relaxed italic">
-                    "Bridging the gap between raw mechanics and autonomous intelligence."
-                </p>
-                <p class="text-slate-300 font-mono text-sm mt-4 leading-relaxed">
-                    AlestA Dynamics is an open-source research and development platform I created, and all research and projects conducted on it are open-source down to the last detail.
-                </p>
-            </div>
-        </section>
-
-        <section class="flex flex-col md:flex-row gap-10 items-start">
-            <div class="md:w-1/3">
-                <span class="text-slate-600 font-mono text-[10px] uppercase tracking-[0.4em]">02// Lead_Engineer</span>
-                <h3 class="text-emerald-400 font-mono font-bold text-xl uppercase mt-2">Ege Ucyol</h3>
-            </div>
-            <div class="md:w-2/3 border-l border-emerald-500/10 pl-8 space-y-4">
-                <p class="text-slate-300 font-mono text-sm leading-relaxed">
-                    I am currently studying in the **Department of Mechanical and Process Engineering** at the University of Bremen. My areas of expertise include structural mechanics, 3D modeling, custom projects, NAS systems, and custom circuit board designs.
-                </p>
-                <div class="grid grid-cols-2 gap-4 pt-4 text-[10px] font-mono uppercase">
-                    <div class="p-3 bg-slate-950/50 border text-slate-300 border-emerald-500/10">
-                        <span class="text-emerald-500">Location:</span> Bremen, Germany
-                    </div>
-                    <div class="p-3 bg-slate-950/50 border text-slate-300 border-emerald-500/10">
-                        <span class="text-emerald-500">Focus:</span> SFF Design & Prototyping
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="flex flex-col md:flex-row gap-10 items-start">
-            <div class="md:w-1/3">
-                <span class="text-slate-600 font-mono text-[10px] uppercase tracking-[0.4em]">03// Capabilities</span>
-                <h3 class="text-emerald-400 font-mono font-bold text-xl uppercase mt-2">Core Stack</h3>
-            </div>
-            <div class="md:w-2/3 border-l border-emerald-500/10 pl-8">
-                <div class="flex flex-wrap gap-2">
-                    <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-[10px] font-mono">AUTODESK_FUSION_360</span>
-                    <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-[10px] font-mono">SFF_CASE_DESIGN</span>
-                    <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-[10px] font-mono">SYSTEM_ARCHITECTURE</span>
-                    <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 text-[10px] font-mono">CUSTOM_BOARD_DESIGN</span>
-                </div>
-            </div>
-        </section>
-        <section class="flex flex-col md:flex-row gap-10 items-start">
-    <div class="md:w-1/3">
-        <span class="text-slate-600 font-mono text-[10px] uppercase tracking-[0.4em]">04// Network_Nodes</span>
-        <h3 class="text-emerald-400 font-mono font-bold text-xl uppercase mt-2">Connect</h3>
-    </div>
-    <div class="md:w-2/3 border-l border-emerald-500/10 pl-8">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-[10px] font-mono uppercase">
-            <a href="https://github.com/ege-labs" target="_blank" class="flex items-center justify-between p-3 bg-slate-950/50 border border-emerald-500/10 hover:border-emerald-500 hover:bg-emerald-500/5 transition-all group">
-                <div class="flex flex-col">
-                    <span class="text-slate-500 group-hover:text-emerald-500 transition-colors">Source_Control</span>
-                    <span class="text-slate-300">GitHub</span>
-                </div>
-                <span class="text-emerald-500 font-bold">/ege-labs</span>
-            </a>
-
-            <a href="https://www.linkedin.com/in/eucyol/" target="_blank" class="flex items-center justify-between p-3 bg-slate-950/50 border border-emerald-500/10 hover:border-emerald-500 hover:bg-emerald-500/5 transition-all group">
-                <div class="flex flex-col">
-                    <span class="text-slate-500 group-hover:text-emerald-500 transition-colors">Professional_Net</span>
-                    <span class="text-slate-300">LinkedIn</span>
-                </div>
-                <span class="text-emerald-500 font-bold">/eucyol</span>
-            </a>
-
-            <a href="mailto:main@alesta-dynamics.com" target="_blank" class="flex items-center justify-between p-3 bg-slate-950/50 border border-emerald-500/10 hover:border-emerald-500 hover:bg-emerald-500/5 transition-all group">
-                <div class="flex flex-col">
-                    <span class="text-slate-500 group-hover:text-emerald-500 transition-colors">Professional_Net</span>
-                    <span class="text-slate-300">Email</span>
-                </div>
-                <span class="text-emerald-500 font-bold">/main@alesta-dynamics.com</span>
-            </a>
-        </div>
-    </div>
-        </section>
-    </div>
-        </main>
-        <footer class="bg-slate-950 p-6 border-t border-emerald-500/10 text-center text-[10px] font-mono text-slate-600">
-            &copy; 2026 AlestA Dynamics | Integrated Engineering Portfolio
-        </footer>
-    </body>
+</body>
 </html>

@@ -1,100 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <title>Project Details | AlestA Dynamics</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project | Alesta Dynamics</title>
+<meta name="description" content="Project documentation from Alesta Dynamics.">
+<meta property="og:title" content="Project | Alesta Dynamics">
+<meta property="og:description" content="Project documentation from Alesta Dynamics.">
+<meta property="og:image" content="https://alestadynamics.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#DADBD7">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="bg-slate-900 flex flex-col min-h-screen text-slate-300 font-sans">
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Alesta Dynamics, home" width="144" height="48"></a>
+  <nav aria-label="Main"><a href="index.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="main">
 
-    <header class="flex justify-between items-center p-6 bg-slate-950 border-b border-emerald-500/20">
-        <div class="flex flex-col items-end">
-            <a class="text-emerald-500 font-bold text-xl font-mono tracking-tighter" href="index.html">
-                alesta<span class="text-red-600">.</span>dynamics
-            </a>
-            <span class="text-white text-xs">By ege</span>
-        </div>
-        <nav class="text-emerald-500 tracking-widest font-mono text-xs flex gap-6">
-             <a href="index.html" class="hover:text-white uppercase transition-all">Home</a>
-             <a href="about.html" class="hover:text-white uppercase transition-all">About</a>
-             <a href="contact.html" class="hover:text-white uppercase transition-all">Contact</a>
-        </nav>
-    </header>
-
-    <main class="flex-grow p-6 md:p-20">
-        <div class="max-w-4xl mx-auto">
-            <div class="mb-6">
-                <a href="index.html" class="text-emerald-500 text-xs font-mono border border-emerald-500/30 px-4 py-2 hover:bg-emerald-500 hover:text-black transition-all">
-                ← BACK_TO_SYSTEM
-                </a>
-            </div>
-            <div class="flex items-center gap-4 mb-8 text-[10px] font-mono uppercase tracking-[0.3em] opacity-50">
-                <span>Core</span> <span>/</span> <span id="project-path">Project_Name</span> <span>/</span> <span class="text-emerald-500">Live_Docs</span>
-            </div>
-
-            <div id="readme-container" class="prose prose-invert max-w-none 
-                prose-headings:text-emerald-500 prose-headings:font-mono prose-headings:uppercase 
-                prose-a:text-emerald-400 prose-code:text-red-400 prose-strong:text-white">
-                <div class="flex flex-col items-center py-20 opacity-30 animate-pulse">
-                    <div class="w-12 h-12 border-2 border-emerald-500 border-t-transparent rounded-full animate-spin"></div>
-                    <p class="mt-4 font-mono tracking-widest text-xs">DECRYPTING_DOCUMENTATION...</p>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <footer class="bg-slate-950 p-6 border-t border-emerald-500/10 text-center text-[10px] font-mono text-slate-600">
-        &copy; 2026 AlestA Dynamics | Integrated Engineering Portfolio
-    </footer>
-
-    <script>
-        async function loadProjectDetails() {
-            const urlParams = new URLSearchParams(window.location.search);
-            const repoName = urlParams.get('repo');
-            
-            if (!repoName) {
-                window.location.href = 'index.html'; 
-                return;
-            }
-
-            document.getElementById('project-path').innerText = repoName.toUpperCase();
-            const container = document.getElementById('readme-container');
-
-            try {
-                const timestamp = new Date().getTime(); 
-                let branch = 'main';
-                
-                let response = await fetch(`https://raw.githubusercontent.com/ege-labs/${repoName}/main/README.md?t=${timestamp}`);
-                
-                if (!response.ok) {
-                    response = await fetch(`https://raw.githubusercontent.com/ege-labs/${repoName}/master/README.md?t=${timestamp}`);
-                    branch = 'master';
-                }
-                
-                if (!response.ok) throw new Error('System_Link_Failure');
-
-                let markdown = await response.text();
-                
-                const rawBaseUrl = `https://raw.githubusercontent.com/ege-labs/${repoName}/${branch}/`;
-                
-                markdown = markdown.replace(/<img([^>]+)src=["'](?!http)([^"']+)["']/g, `<img$1src="${rawBaseUrl}$2"`);
-                markdown = markdown.replace(/!\[([^\]]*)\]\((?!http)([^\)]+)\)/g, `![$1](${rawBaseUrl}$2)`);
-
-                container.innerHTML = marked.parse(markdown);
-                
-            } catch (error) {
-                container.innerHTML = `
-                    <div class="border border-red-500/20 bg-red-500/5 p-10 text-center">
-                        <h1 class="text-red-500 font-mono text-xl mb-4">[404_DATA_NOT_FOUND]</h1>
-                        <p class="text-slate-500 font-mono text-xs">The requested documentation (README.md) does not exist, is private, or branch is unknown.</p>
-                    </div>
-                `;
-            }
-        }
-
-        loadProjectDetails();
-    </script>
+<section class="title"><div class="doc-head"><div><p class="actions"><a class="more" href="index.html#work">← All projects</a><a class="more" id="repo-link" href="https://github.com/ege-labs">View on GitHub</a></p><h1 id="repo-title">Project</h1></div><div id="repo-flag"></div></div></section>
+<section class="band"><div class="readme" id="readme" aria-live="polite"><p>Loading the documentation from GitHub…</p></div></section>
+</main>
+<footer>
+  <div class="cols">
+    <a class="logo" href="index.html"><img src="assets/logo-white.svg" alt="Alesta Dynamics, home" width="210" height="70"></a>
+    <ul>
+      <li><a href="index.html#work">Projects</a></li><li><a href="about.html">About</a></li><li><a href="FAQ.html">Questions</a></li><li><a href="contact.html">Contact</a></li>
+      <li><a href="https://github.com/ege-labs">GitHub</a></li><li><a href="https://www.linkedin.com/in/eucyol/">LinkedIn</a></li>
+    </ul>
+  </div>
+  <p class="small">© 2026 Alesta Dynamics. Designed and built by Ege Üçyol in Bremen, Germany.</p>
+</footer>
+<script src="assets/flags.js"></script>
+<script src="assets/marked.min.js"></script>
+<script src="assets/purify.min.js"></script>
+<script src="assets/docs.js"></script>
 </body>
 </html>
